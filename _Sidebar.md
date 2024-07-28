@@ -1,5 +1,5 @@
 <details>
-<summary>## 1.0 Set-Up</summary>
+<summary><span style="font:18">1.0 Set-Up</span></summary>
 
 ### Python
 
