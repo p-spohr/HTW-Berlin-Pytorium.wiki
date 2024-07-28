@@ -1,4 +1,4 @@
-### 1 Set-Up
+### 1.0 Set-Up
 
 #### 1.1 [Python Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-Installation)
 
@@ -14,23 +14,23 @@
 
 ---
 
-### 3 Python Bausteine
+### 2.0 Python Bausteine
 
-#### 3.1 Kommentare und Docstrings
+#### 2.1 Kommentare und Docstrings
 
-#### 3.2 Variablen und Rechnungen
+#### 2.2 Variablen und Rechnungen
 
-#### 3.3 Built-in Datentypen
+#### 2.3 Built-in Datentypen
 
-#### 3.4 Built-in Modulen
+#### 2.4 Built-in Modulen
 
-#### 3.5 Built-in Funktionen
+#### 2.5 Built-in Funktionen
 
-#### 3.6 if- und while-Schleife
+#### 2.6 if- und while-Schleife
 
-#### 3.7 for-Schleife
+#### 2.7 for-Schleife
 
-#### 3.8 Benutzerbedingte Funktionen
+#### 2.8 Benutzerbedingte Funktionen
 
 ---
 
