@@ -1,4 +1,4 @@
-### 1 Set Up
+### 1 Set-Up
 
 #### 1.1 [Python Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-Installation)
 
@@ -10,9 +10,11 @@
 
 #### 1.5 [Python venv](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-venv)
 
+#### 1.6 [PowerShell](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/PowerShell)
+
 ---
 
-### 3 Common [Standard Library]
+### 3 Python Bausteine
 
 #### 3.1 Kommentare und Docstrings
 
