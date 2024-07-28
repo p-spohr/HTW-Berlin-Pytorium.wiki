@@ -14,9 +14,9 @@
 
 #### 1.7 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Git)
 
-#### 1.8 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
+#### 1.8 [GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
 
-#### 1.9 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
+#### 1.9 [GitHub CLI](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
 
 ---
 
