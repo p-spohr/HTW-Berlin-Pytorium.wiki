@@ -1,5 +1,7 @@
 
-PowerShell ist ein Cross-Platform Shell, eine Scripting-Sprache und ein Configuration Management Framework. PowerShell funktioniert an Windows, Linux und macOS.
+PowerShell ist ein Cross-Platform Shell, eine Skriptsprache und ein Configuration-Management-Framework. PowerShell funktioniert an Windows, Linux und macOS.
+
+Im Klartext: Mit PowerShell kann man OS Aufgaben automatisieren.
 
 https://learn.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7.4
 
