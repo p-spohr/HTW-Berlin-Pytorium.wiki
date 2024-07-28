@@ -1,4 +1,5 @@
-## 1.0 Set-Up
+<details>
+<summary>## 1.0 Set-Up</summary>
 
 ### Python
 
@@ -27,6 +28,8 @@
 #### 1.8 [GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
 
 #### 1.9 [GitHub CLI](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
+
+</details>
 
 ---
 
