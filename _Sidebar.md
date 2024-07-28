@@ -12,6 +12,12 @@
 
 #### 1.6 [PowerShell](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/PowerShell)
 
+#### 1.7 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Git)
+
+#### 1.8 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
+
+#### 1.9 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
+
 ---
 
 ### 2.0 Python Bausteine
