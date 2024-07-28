@@ -4,6 +4,8 @@
 - [x] Einfach zu clonen order forken!
 - [x] Umfangreiche Beispiele!
 
+---
+
 # Einleitung
 
 1. Organisatorisches <br>
@@ -15,15 +17,17 @@
    - Kommandozeilenschnittstelle und Automatisierung
    - Data Science und Machine Learning
 
-## FAQ
+---
+
+# FAQ
 
 - Was ist Python? <br>
 - Warum sollte ich Python lernen? <br>
 
-Wissenswertes 
+---
+
+# Wissenswertes 
 <details>
 <summary> Wie alt ist Python? </summary>
 33. Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden.
 </details>
-
----
