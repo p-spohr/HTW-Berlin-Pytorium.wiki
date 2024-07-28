@@ -29,5 +29,5 @@
 # Wissenswertes 
 <details>
 <summary> Wie alt ist Python? </summary>
-   33. Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden.
+Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden.
 </details>
