@@ -1,5 +1,5 @@
 # Welcome to the Python Tutorium Wiki!
-<span style="color:blue">some *blue* text</span>
+
 - [x] Alles auf ein Wiki!
 - [x] Einfach zu clonen order forken!
 - [x] Umfangreiche Beispiele!
