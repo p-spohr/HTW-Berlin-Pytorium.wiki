@@ -1,6 +1,6 @@
 ### 1 Set Up
 
-#### 1.1 Python Installation
+#### 1.1 [Python Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-Installation)
 
 #### 1.1 [Anaconda]
 
