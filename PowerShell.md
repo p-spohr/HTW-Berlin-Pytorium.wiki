@@ -3,6 +3,8 @@ PowerShell ist ein Cross-Platform Shell, eine Skriptsprache und ein Configuratio
 
 Im Klartext: Mit PowerShell kann man OS Aufgaben automatisieren.
 
-https://learn.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7.4
+[Profile Set-Up Beispiel](https://github.com/p-spohr/HTW-Berlin-Pytorium/blob/main/PowerShell_Profile) 
 
-https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-7.4
+[Overview](https://learn.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7.4)
+
+[Installation](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-7.4)
