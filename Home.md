@@ -1,26 +1,29 @@
 # Welcome to the Python Tutorium wiki!
 
-- [x] Everything in one place!
-- [x] Easy to clone or fork!
-- [x] Plenty of examples!
+- [x] Alles auf ein Wiki!
+- [x] Einfach zu clonen order forken!
+- [x] Umfangreiche Beispiele!
 
 # Einleitung
 
 1. Organisatorisches <br>
+-- Einzelheiten werden noch bekannt gegeben
 2. Terminplan <br>
+-- Einzelheiten werden noch bekannt gegeben
 3. Ziele
+-- Python Bausteine und die Standard Library
+-- Kommandozeilenschnittstelle und Automatisierung
+-- Data Science und Machine Learning
 
 ## FAQ
 
+- Was ist Python? <br>
 - Warum sollte ich Python lernen? <br>
-- Umfangreiche Beispiele <br>
-- Weitere Lektüre
 
+Wissenswertes 
 <details>
-<summary> Pythonista? </summary>
-1. Warum sollte ich Python lernen? <br>
-2. Umfangreiche Beispiele <br>
-3. Weitere Lektüre
+<summary> Wie alt ist Python? </summary>
+- 33. Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden.
 </details>
 
 ---
