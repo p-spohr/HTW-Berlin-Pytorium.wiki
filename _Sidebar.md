@@ -34,13 +34,13 @@
 
 ### 2.1 Rechner und Speicher
 
-#### 2.1.1 [Operatoren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Arithmetik)
+#### 2.1.1 [Arithmetische Operatoren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Arithmetische-Operatoren)
 
-#### 2.1.2 [Datentypen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python)
+#### 2.1.2 [Datentypen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Datentypen)
 
-#### 2.1.3 [Datentypumwandlung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python)
+#### 2.1.3 [Datenstrukturen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Datenstrukturen)
 
-### 2.2 Bedingungen und Schleifen
+### 2.2 Kontrollfluss
 
 #### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/if-Schleife)
 
@@ -56,7 +56,7 @@
 
 #### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
 
-## 
+## Objektorientiertes Programmieren
 <details>
 <summary>Objektorientiertes Programmieren</summary>
 
