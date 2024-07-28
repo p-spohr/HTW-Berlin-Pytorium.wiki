@@ -4,6 +4,7 @@
 
 <summary>Set-Up</summary>
 
+### Python
 <details>
 <summary>Python</summary>
 ### Python
@@ -31,8 +32,8 @@
 </details>
 
 ### Versionskontrolle
-<summary>Versionskontrolle</summary>
 <details>
+<summary>Versionskontrolle</summary>
 #### 1.7 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Git)
 #### 1.8 [GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
 #### 1.9 [GitHub CLI](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
