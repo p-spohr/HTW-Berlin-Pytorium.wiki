@@ -1,5 +1,7 @@
+## 1.0 Set-Up
+
 <details>
-<summary><span style="font:18">1.0 Set-Up</span></summary>
+<summary>Mehr</summary>
 
 ### Python
 
