@@ -1,16 +1,26 @@
-### 1.0 Set-Up
+## 1.0 Set-Up
+
+### Python
 
 #### 1.1 [Python Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-Installation)
+
+### Code-Editor
 
 #### 1.2 [Visual Studio Code](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Visual-Studio-Code)
 
 #### 1.3 [Jupyter Notebook](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Jupyter-Notebook)
 
+### Environment
+
 #### 1.4 [Anaconda Navigator](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Anaconda-Navigator)
 
 #### 1.5 [Python venv](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-venv)
 
+### Befehlszeilenschnittstelle
+
 #### 1.6 [PowerShell](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/PowerShell)
+
+### Versionskontrolle
 
 #### 1.7 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Git)
 
