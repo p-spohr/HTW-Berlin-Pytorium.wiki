@@ -1,36 +1,20 @@
 # Welcome to the Python Tutorium wiki!
 
-
 - [x] Everything in one place!
 - [x] Easy to clone or fork!
 - [x] Plenty of examples!
 
-
+# Einleitung
 
 1. Organisatorisches <br>
 2. Terminplan <br>
 3. Ziele
 
-<details>
-<summary> Los geht's! </summary>
-1. Organisatorisches <br>
-2. Terminplan <br>
-3. Ziele
-</details>
+## FAQ
 
-### 1 Einleitung
-
-#### 1.1 [Python Tutorium](https://github.com/p-spohr/Python-Resources/wiki/Python-Tutorium)
-
-<details>
-<summary> Los geht's! </summary>
-1. Organisatorisches <br>
-2. Terminplan <br>
-3. Ziele
-</details>
-
-
-#### 1.2 [Python Programmierung 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
+- Warum sollte ich Python lernen? <br>
+- Umfangreiche Beispiele <br>
+- Weitere Lektüre
 
 <details>
 <summary> Pythonista? </summary>
