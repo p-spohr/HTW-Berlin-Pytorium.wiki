@@ -1,33 +1,12 @@
-### 1 Einleitung
+### 1 Set Up
 
-#### 1.1 [Python Tutorium](https://github.com/p-spohr/Python-Resources/wiki/Python-Tutorium)
+#### 1.1 Python Installation
 
-<details>
-<summary> Los geht's! </summary>
-1. Organisatorisches <br>
-2. Terminplan <br>
-3. Ziele
-</details>
+#### 1.1 [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
 
+#### 1.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
 
-#### 1.2 [Python Programmierung 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
-
-<details>
-<summary> Pythonista? </summary>
-1. Warum sollte ich Python lernen? <br>
-2. Umfangreiche Beispiele <br>
-3. Weitere Lektüre
-</details>
-
----
-
-### 2 Set Up
-
-#### 2.1 [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
-
-#### 2.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
-
-#### 2.3 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
+#### 1.3 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
 
 ---
 
