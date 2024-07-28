@@ -1,6 +1,6 @@
 
 PowerShell ist ein Cross-Platform Shell, eine Skriptsprache und ein Configuration-Management-Framework. 
-<br>Im Klartext: Mit PowerShell kann man OS Aufgaben automatisieren.
+<br>*Im Klartext: Mit PowerShell kann man OS Aufgaben automatisieren.*
 
 >PowerShell funktioniert an Windows, Linux und macOS.
 
