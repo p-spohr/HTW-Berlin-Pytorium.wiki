@@ -34,27 +34,27 @@
 
 ### 2.1 Rechner und Speicher
 
-#### 2.1.1 Arithmetik
+#### 2.1.1 [Operatoren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Arithmetik)
 
-#### 2.1.2 Datentypen
+#### 2.1.2 [Datentypen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python)
 
-#### 2.1.3 Kommentare
+#### 2.1.3 [Datentypumwandlung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python)
 
-### 2.2 Datenfluss
+### 2.2 Bedingungen und Schleifen
 
-#### 2.2.1 if-Schleife
+#### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/if-Schleife)
 
-#### 2.2.2 while-Schleife
+#### 2.2.2 [for-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/for-Schleife)
 
-#### 2.2.3 for-Schleife
+#### 2.2.3 [while-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/while-Schleife)
 
 ### 2.3 Funktionen
 
-#### 2.3.1 Built-in
+#### 2.3.1 [Built-in-Funktionen Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Built-in-Funktionen)
 
-#### 2.3.2 Benutzer definierte
+#### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Benutzerdefinierte-Funktionen)
 
-#### 2.3.3 Kommentare
+#### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
 
 ## 
 <details>
