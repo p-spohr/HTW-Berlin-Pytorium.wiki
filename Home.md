@@ -1,4 +1,4 @@
-# Welcome to the Python Tutorium wiki!
+# Welcome to the Python Tutorium Wiki!
 
 - [x] Alles auf ein Wiki!
 - [x] Einfach zu clonen order forken!
