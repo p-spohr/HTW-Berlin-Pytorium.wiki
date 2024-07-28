@@ -4,3 +4,11 @@
 - [x] Everything in one place!
 - [x] Easy to clone or fork!
 - [x] Plenty of examples!
+
+
+<details>
+<summary> Los geht's! </summary>
+1. Organisatorisches <br>
+2. Terminplan <br>
+3. Ziele
+</details>
