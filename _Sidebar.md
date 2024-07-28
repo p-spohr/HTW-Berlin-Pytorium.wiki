@@ -2,15 +2,15 @@
 
 #### 1.1 Python Installation
 
-#### 1.1 [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
+#### 1.1 [Anaconda]
 
-#### 1.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
+#### 1.2 [Jupyter Notebook]
 
-#### 1.3 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
+#### 1.3 [Visual Studio Code]
 
 ---
 
-### 3 Common [Standard Library](https://docs.python.org/3/library/index.html)
+### 3 Common [Standard Library]
 
 #### 3.1 Kommentare und Docstrings
 
@@ -30,7 +30,7 @@
 
 ---
 
-### 4 Advanced [Standard Library](https://docs.python.org/3/library/index.html)
+### 4 Advanced [Standard Library]
 
 #### 4.1 String Bearbeitung
 
