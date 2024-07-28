@@ -7,7 +7,7 @@
 # Einleitung
 
 1. Organisatorisches <br>
-  - Einzelheiten werden noch bekannt gegeben
+   - Einzelheiten werden noch bekannt gegeben
 2. Terminplan <br>
 - Einzelheiten werden noch bekannt gegeben
 3. Ziele
