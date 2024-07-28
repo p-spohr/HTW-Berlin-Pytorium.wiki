@@ -9,11 +9,11 @@
 1. Organisatorisches <br>
    - Einzelheiten werden noch bekannt gegeben
 2. Terminplan <br>
-- Einzelheiten werden noch bekannt gegeben
+   - Einzelheiten werden noch bekannt gegeben
 3. Ziele
-- Python Bausteine und die Standard Library
-- Kommandozeilenschnittstelle und Automatisierung
-- Data Science und Machine Learning
+   - Python Bausteine und die Standard Library
+   - Kommandozeilenschnittstelle und Automatisierung
+   - Data Science und Machine Learning
 
 ## FAQ
 
