@@ -4,7 +4,7 @@ Folge die Anweisungen für dein Betriebsystem (Windows, macOS, Linux), um [VS Co
 
 [Hier](https://code.visualstudio.com/docs) kannst du weiter suchen für spezifische Fragen in der Dokumentation.
 
-Wichtig für uns ist das [Python Kurzanleitung](https://code.visualstudio.com/docs/python/python-quick-start)
+> Wichtig für uns ist das [Python Kurzanleitung](https://code.visualstudio.com/docs/python/python-quick-start)
 
 # Python Interactive window
 
