@@ -1,7 +1,28 @@
 # Set-Up
 
 Folge die [Python-Installation Anweisungen](https://www.python.org/downloads/) für dein Betriebssystem (Windows, macOS, Linux). 
+<br> <br>
 
-<div align="center>
-<img width="675" alt="image" src="https://github.com/user-attachments/assets/d8b6784d-d8a4-4d41-9d8e-9ee8d83d40d9">
+<div align="center">
+
+Wenn alles erfolgreich ist, dann kann man ***py*** oder ***python*** in einem CLI eintippen und diese Nachricht bekommen. Hier kannst du direkt skripten. 
+
+Tippe ***quit()*** ein, um das Interpreter zu schließen.
+
+<img width="675" alt="image" src="https://github.com/user-attachments/assets/bb617b96-2f5c-4bf6-9f4b-84ea92c151e6">
+
 </div>
+
+<br> <br>
+<div align="center">
+
+PIP ist Pythons Package Manager. Tippe ***pip -h*** ein, um alle Optionen zu sehen.
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/941d720d-0d83-4575-a4f0-33ead78eeafc">
+
+</div>
+
+```
+
+
+```
