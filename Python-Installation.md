@@ -14,9 +14,12 @@ Tippe ***quit()*** ein, um das Interpreter zu schließen.
 </div>
 
 <br> <br>
+
+# Package Installation
+
 <div align="center">
 
-PIP ist Pythons Package Manager. Tippe ***pip -h*** ein, um alle Optionen zu sehen.
+PIP ist Pythons Package Manager und ist schon installiert. Tippe ***pip -h*** ein, um alle Optionen zu sehen.
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/941d720d-0d83-4575-a4f0-33ead78eeafc">
 
