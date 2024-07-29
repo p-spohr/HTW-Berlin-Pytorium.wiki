@@ -8,9 +8,9 @@
 
 # Organisatorisches
 
-Terminplan <br>
+- Terminplan
   - Einzelheiten werden noch bekannt gegeben
-Ziele
+- Ziele
   - Python Bausteine und die Standard Library
   - Kommandozeilenschnittstelle und Automatisierung
   - Data Science und Machine Learning
