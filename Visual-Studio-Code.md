@@ -16,5 +16,20 @@ Man braucht nur ein Python Environment mit dem [Jupyter package](https://pypi.or
 
 Man kann das Interpreter wählen. Siehe gelbes Teil unten.
 <div align="center">
+
+
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/d96c98a3-85cc-46ed-8818-672081495139">
 </div>
+
+# VS Code CLI
+
+```PowerShell
+# öffnet Arbeitsverzeichnis in VS Code
+> code .
+
+# öffnet Datei
+> code <Dateipfad>
+
+# erstellt neue Datei
+> code <Dateiname>
+```
