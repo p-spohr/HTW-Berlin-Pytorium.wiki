@@ -42,7 +42,7 @@
 
 ### 2.2 Kontrollfluss
 
-#### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/if-Schleife)
+#### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/if-Bedingung)
 
 #### 2.2.2 [for-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/for-Schleife)
 
