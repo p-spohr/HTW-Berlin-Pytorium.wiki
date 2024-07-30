@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>Set-Up</summary>
+<summary>Mach dich bereit!</summary>
 
 ### 1.1 Python
 #### 1.1.1 [Python Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Python-Installation)
@@ -30,7 +30,7 @@
 ## 2 Bausteine
 
 <details>
-<summary>Bausteine</summary>
+<summary>Los geht's!</summary>
 
 ### 2.1 Rechner und Speicher
 
@@ -58,6 +58,15 @@
 
 #### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
 
+## Lernzielkontrolle
+<details>
+<summary>Übung macht den Meister!</summary>
+
+### Klassen
+
+</details
+
+</details>
 ## Objektorientiertes Programmieren
 <details>
 <summary>Objektorientiertes Programmieren</summary>
