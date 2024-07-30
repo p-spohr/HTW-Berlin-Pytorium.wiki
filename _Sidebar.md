@@ -25,7 +25,6 @@
 
 </details>
 
----
 
 ## 2 Bausteine
 
@@ -52,40 +51,59 @@
 
 ### 2.3 Funktionen
 
-#### 2.3.1 [Built-in-Funktionen Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Built-in-Funktionen)
+#### 2.3.1 [Built-in-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Built-in-Funktionen)
 
 #### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Benutzerdefinierte-Funktionen)
 
 #### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
 
-## Lernzielkontrolle
+</details>
+
+## 3 Lernzielkontrolle
+
 <details>
 <summary>Übung macht den Meister!</summary>
 
-### Klassen
+### Funktionen von Null an
 
-</details
+### List-Comprehension Verständnis
+
+### Lambda(en) Sie die Funktionen
 
 </details>
-## Objektorientiertes Programmieren
+
+## 4 Fortgeschrittene Themen
+
 <details>
-<summary>Objektorientiertes Programmieren</summary>
+<summary>Wie ein Profi!</summary>
 
-### Klassen
+### 4.1 Objektorientiertes Programmieren
 
-</details
+### 4.2 String Bearbeitung
+
+### 4.3 Reguläre Ausdrücke
+
+### 4.4 Dateien Verwaltung
+
+### 4.5 Datenmanagement
 
 </details>
 
 
----
+## 5 Aufträge
 
-### 4 Advanced [Standard Library]
+<details>
+<summary>Kasse Machen!</summary>
 
-#### 4.1 String Bearbeitung
+### Datenreinigung für Kuchenbasar (Excel) [Bremen] 💶 
 
-#### 4.2 Reguläre Ausdrücke
+### Debug Hilfe für Python-Skript [Frankfurt] 💶 
 
-#### 4.3 Dateien Verwaltung
+### Basketballmannschaft Datenanalyse [Hamburg] 💶 💶 
 
-#### 4.4 Datenmanagement
+### Python Environment Automatisierung [Berlin] 💶 💶 💶 
+
+### Bilderkennung von Tieren [München] 💶 💶 💶 💶 
+
+</details>
+
