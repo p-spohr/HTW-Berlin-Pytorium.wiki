@@ -1,1 +1,1 @@
-if-Bedingung
+https://docs.python.org/3/tutorial/controlflow.html#if-statements
