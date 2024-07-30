@@ -23,6 +23,8 @@ Man kann das Interpreter wählen. Siehe gelbes Teil unten.
 
 # VS Code CLI
 
+VS Code kommt mit [VS Code CLI](https://code.visualstudio.com/docs/editor/command-line) und ist hilfreich zu benutzen, besonders wenn man die Extensions managen will.
+
 ```PowerShell
 # öffnet Arbeitsverzeichnis in VS Code
 > code .
@@ -32,4 +34,12 @@ Man kann das Interpreter wählen. Siehe gelbes Teil unten.
 
 # erstellt neue Datei
 > code <Dateiname>
+
+# Hilfe
+> code -h
+
+# liste die Extensions
+> code --list-extensions
+
+
 ```
