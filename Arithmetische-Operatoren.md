@@ -26,7 +26,7 @@ Was ist die Ausgabe?
 4 + 3 * 2
 ```
 <details>
-<summary>Antwort</summary>
+<summary>Lösung</summary>
 
 <br>
 
@@ -42,7 +42,7 @@ Was ist die Ausgabe?
 2 * (1 == 1) + 1
 ```
 <details>
-<summary>Antwort</summary>
+<summary>Lösung</summary>
 
 <br>
 
@@ -60,7 +60,7 @@ Was ist die Ausgabe?
 'X' * (194 % 10)
 ```
 <details>
-<summary>Antwort</summary>
+<summary>Lösung</summary>
 
 <br>
 
@@ -78,7 +78,7 @@ Erzeugen Sie diese Ausgabe in nur einer Zeile (manuell schreiben vermeiden).
 > 'Ich habe 4590459045904590459045904590459045904590 Erdbeeren!?!?!?!?!?!?!?!?!?!?'
 
 <details>
-<summary>Antwort</summary>
+<summary>Lösung</summary>
 
 <br>
 
@@ -97,7 +97,7 @@ Ergibt der Code True oder False? Warum?
 ```
 
 <details>
-<summary>Antwort</summary>
+<summary>Lösung</summary>
 
 <br>
 
