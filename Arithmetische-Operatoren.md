@@ -104,6 +104,7 @@ Ergibt der Code True oder False? Warum?
 > False
 
 Zur Erinnerung: Index beginnt auf 0!
+
 Obwohl '45390'[3] '9' ist, die ist ein **str** und nicht ein **int** wie 9
 <br>
 Wir besprechen Datentypen als Nächstes
