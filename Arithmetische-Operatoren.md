@@ -74,7 +74,7 @@ Was ist die Ausgabe?
 
 ## 4. Frage
 
-Erzeugen Sie diese Ausgabe mit nur einer Zeile (manuell schreiben vermeiden).
+Erzeugen Sie diese Ausgabe in nur einer Zeile (manuell schreiben vermeiden).
 > 'Ich habe 4590459045904590459045904590459045904590 Erdbeeren!?!?!?!?!?!?!?!?!?!?'
 
 <details>
@@ -83,7 +83,7 @@ Erzeugen Sie diese Ausgabe mit nur einer Zeile (manuell schreiben vermeiden).
 <br>
 
 ```Python
-'Ich habe ' + '4590' * 10 + ' Erdbeeren' + '~!' * 10
+'Ich habe ' + '4590' * 10 + ' Erdbeeren' + '!?' * 10
 ```
 
 </details>
