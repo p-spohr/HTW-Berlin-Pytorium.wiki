@@ -19,7 +19,7 @@ Beginnen Sie hier mit [Arithmetische Operatoren Beispiele](https://github.com/p-
 
 # Lernzielkontrolle
 
-## 1. Frage
+## 1. Aufgabe
 
 Was ist die Ausgabe?
 ```Python
@@ -35,7 +35,7 @@ Was ist die Ausgabe?
 Multiplikation kommt vor Addition
 </details>
 
-## 2. Frage
+## 2. Aufgabe
 
 Was ist die Ausgabe?
 ```Python
@@ -53,7 +53,7 @@ True ist 1, False ist 0
 2 * 1 + 1 ist 3
 </details>
 
-## 3. Frage
+## 3. Aufgabe
 
 Was ist die Ausgabe?
 ```Python
@@ -72,7 +72,7 @@ Was ist die Ausgabe?
 </details>
 
 
-## 4. Frage
+## 4. Aufgabe
 
 Erzeugen Sie diese Ausgabe in nur einer Zeile (manuell schreiben vermeiden).
 > 'Ich habe 4590459045904590459045904590459045904590 Erdbeeren!?!?!?!?!?!?!?!?!?!?'
