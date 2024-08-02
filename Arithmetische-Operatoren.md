@@ -1,1 +1,111 @@
-https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+# Arithmetik
+
+<br>
+
+Python funktioniert wie ein normaler Rechner und kann alle Arithmetik berechnen:
+- Addition
+- Subtraktion
+- Multiplikation
+- Division
+
+<br>
+
+Python kann viel mehr!
+Beginnen Sie hier mit [Arithmetische Operatoren Beispiele](https://github.com/p-spohr/HTW-Berlin-Pytorium/blob/main/2-Grundlegend/2.1-Rechner-und-Speicher/2.1.1-Arithmetische-Operatoren/beispiele.py).
+
+Üben Sie verschieden Operatoren und Reihenfolge.
+
+> Mehr Beispiele: [Python Documentation](https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator)
+
+# Lernzielkontrolle
+
+## 1. Frage
+
+Was ist die Ausgabe?
+```Python
+4 + 3 * 2
+```
+<details>
+<summary>Antwort</summary>
+
+<br>
+
+> 10
+
+Multiplikation kommt vor Addition
+</details>
+
+## 2. Frage
+
+Was ist die Ausgabe?
+```Python
+2 * (1 == 1) + 1
+```
+<details>
+<summary>Antwort</summary>
+
+<br>
+
+> 3
+
+True ist 1, False ist 0
+<br>
+2 * 1 + 1 ist 3
+</details>
+
+## 3. Frage
+
+Was ist die Ausgabe?
+```Python
+'X' * (194 % 10)
+```
+<details>
+<summary>Antwort</summary>
+
+<br>
+
+> XXXX
+
+% heißt Modus und 194 % 10 hat 4 Rest
+<br>
+'X' * 4 dupliziert X viermal
+</details>
+
+
+## 4. Frage
+
+Erzeugen Sie diese Ausgabe mit nur einer Zeile (manuell schreiben vermeiden).
+> 'Ich habe 4590459045904590459045904590459045904590 Erdbeeren!?!?!?!?!?!?!?!?!?!?'
+
+<details>
+<summary>Antwort</summary>
+
+<br>
+
+```Python
+'Ich habe ' + '4590' * 10 + ' Erdbeeren' + '~!' * 10
+```
+
+</details>
+
+
+## 5. Frage
+
+Ergibt der Code True oder False? Warum?
+```Python
+'45390'[3] == 9
+```
+<details>
+<summary>Antwort</summary>
+
+<br>
+
+> False
+
+Obwohl '45390'[3] ist '9', es ist ein str und nicht ein int wie 9
+<br>
+Wir besprechen Datentypen als Nächstes
+</details>
+
+
+
