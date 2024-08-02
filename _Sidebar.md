@@ -26,7 +26,7 @@
 </details>
 
 
-## 2 Bausteine
+## 2 Grundlegend
 
 <details>
 <summary>Los geht's!</summary>
@@ -59,40 +59,37 @@
 
 </details>
 
-## 3 Wichtige Libraries
 
-<details>
-<summary>Bibliothekskarte beantragen!</summary>
-
-### 3.1 NumPy
-
-### 3.2 pandas
-
-### 3.3 Matplotlib
-
-### 3.4 scikit-learn
-
-</details>
-
-
-## 4 Fortgeschrittene Themen
+## 3 Fortgeschritten
 
 <details>
 <summary>Wie ein Profi!</summary>
 
-### 4.1 Objektorientiertes Programmieren
+### 3.1 Objektorientiertes Programmieren
 
-### 4.2 String Bearbeitung
+### 3.2 Reguläre Ausdrücke
 
-### 4.3 Reguläre Ausdrücke
+### 3.3 SQLite
 
-### 4.4 Dateien Verwaltung
+### 3.4 Argparser
 
-### 4.5 Datenmanagement
+### 3.5 Tkinter
 
-### 4.6 Argparser
+</details>
 
-### 4.7 Tkinter
+
+## 4 Wichtige Libraries
+
+<details>
+<summary>Bibliothekskarte beantragen!</summary>
+
+### 4.1 NumPy
+
+### 4.2 pandas
+
+### 4.3 Matplotlib
+
+### 4.4 scikit-learn
 
 </details>
 
@@ -116,9 +113,13 @@
 
 ###  Junior 💶 💶 💶
 
-#### Python Environment Automatisierung [Tiller GmbH - Berlin]
+#### Python Environment Automatisierung [Tiller GmbH - Hannover]
+
+#### Local SQLite für Reisedaten [TAXInow GmbH - Hannover]
 
 ###  Profi 💶 💶 💶 💶 
+
+#### Entschlüsselung von Dokumente [US Consulate - Berlin]
 
 #### Bilderkennung von Tieren [Avvenno AG - München]
 
