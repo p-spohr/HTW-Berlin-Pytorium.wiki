@@ -100,7 +100,7 @@
 ## 5 Aufträge
 
 <details>
-<summary>Kasse Machen!</summary>
+<summary>Kasse machen!</summary>
 
 ### Newbie 💶
 
