@@ -55,11 +55,9 @@
 
 #### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Benutzerdefinierte-Funktionen)
 
-#### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
+#### 2.3.3 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Anonyme-Lambda-Funktionen)
 
-#### 2.3.4 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Anonyme-Lambda-Funktionen)
-
-#### 2.3.5 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Decorators)
+#### 2.3.4 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Decorators)
 
 </details>
 
