@@ -59,19 +59,6 @@
 
 </details>
 
-## 3 Lernzielkontrolle
-
-<details>
-<summary>Übung macht den Meister!</summary>
-
-### Funktionen von Null an
-
-### List-Comprehension Verständnis
-
-### Lambda(en) Sie die Funktionen
-
-</details>
-
 ## 4 Fortgeschrittene Themen
 
 <details>
@@ -87,6 +74,10 @@
 
 ### 4.5 Datenmanagement
 
+### 4.6 Argparser
+
+### 4.7 Tkinter
+
 </details>
 
 
@@ -95,15 +86,25 @@
 <details>
 <summary>Kasse Machen!</summary>
 
-### Datenreinigung für Kuchenbasar (Excel) [Bremen] 💶 
+### Newbie 💶
 
-### Debug Hilfe für Python-Skript [Frankfurt] 💶 
+#### Debug Hilfe für Python-Skript [Edmund - Frankfurt]
 
-### Basketballmannschaft Datenanalyse [Hamburg] 💶 💶 
+#### Funktionen Vereinfachen [Susi - Dortmund]
 
-### Python Environment Automatisierung [Berlin] 💶 💶 💶 
+### Freelancer 💶 💶 
 
-### Bilderkennung von Tieren [München] 💶 💶 💶 💶 
+#### Datenreinigung für Kuchenbasar (Excel) [Sportverein - Bremen]
+
+#### Basketballmannschaft Datenanalyse [Coach Smith - Hamburg]
+
+###  Junior 💶 💶 💶
+
+#### Python Environment Automatisierung [Tiller GmbH - Berlin]
+
+###  Profi 💶 💶 💶 💶 
+
+#### Bilderkennung von Tieren [Avvenno AG - München]
 
 </details>
 
