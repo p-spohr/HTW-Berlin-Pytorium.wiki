@@ -57,6 +57,10 @@
 
 #### 2.3.3 [Kommentare und Docstrings](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kommentare-und-Docstrings)
 
+#### 2.3.4 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Anonyme-Lambda-Funktionen)
+
+#### 2.3.5 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Decorators)
+
 </details>
 
 
