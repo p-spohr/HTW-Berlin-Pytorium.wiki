@@ -95,6 +95,7 @@ Ergibt der Code True oder False? Warum?
 ```Python
 '45390'[3] == 9
 ```
+
 <details>
 <summary>Antwort</summary>
 
@@ -102,7 +103,8 @@ Ergibt der Code True oder False? Warum?
 
 > False
 
-Obwohl '45390'[3] ist '9', es ist ein str und nicht ein int wie 9
+Zur Erinnerung: Index beginnt auf 0!
+Obwohl '45390'[3] '9' ist, die ist ein **str** und nicht ein **int** wie 9
 <br>
 Wir besprechen Datentypen als Nächstes
 </details>
