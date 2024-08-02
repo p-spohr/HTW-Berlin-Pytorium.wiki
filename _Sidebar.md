@@ -59,6 +59,22 @@
 
 </details>
 
+## 3 Wichtige Libraries
+
+<details>
+<summary>Bibliothekskarte beantragen!</summary>
+
+### 3.1 NumPy
+
+### 3.2 pandas
+
+### 3.3 Matplotlib
+
+### 3.4 scikit-learn
+
+</details>
+
+
 ## 4 Fortgeschrittene Themen
 
 <details>
