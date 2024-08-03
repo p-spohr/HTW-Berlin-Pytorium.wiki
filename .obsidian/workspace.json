@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "a test.md",
+                "file": "Git/GitHub.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "a test.md",
+                "file": "Git/GitHub.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "a test.md",
+                "file": "Git/GitHub.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "a test.md"
+                "file": "Git/GitHub.md"
               }
             }
           }
@@ -173,12 +173,13 @@
   },
   "active": "dab276026390de7b",
   "lastOpenFiles": [
+    "Git/Git.md",
+    "Git/GitHub-CLI.md",
+    "a test.md",
+    "Git",
     "Test 2.md",
     "for-Schleife.md",
-    "Git.md",
-    "a test.md",
     "Test/test1.md",
-    "Untitled",
     "Test",
     "while-Schleife.md",
     "Visual-Studio-Code.md",
@@ -192,14 +193,12 @@
     "Jupyter-Notebook.md",
     "if-Bedingung.md",
     "Home.md",
-    "GitHub-CLI.md",
-    "GitHub.md",
+    "Git/GitHub.md",
     "Datentypen.md",
     "Datenstrukturen.md",
     "Built-in-Funktionen.md",
     "Benutzerdefinierte-Funktionen.md",
     "Arithmetische-Operatoren.md",
-    "Anaconda-Navigator.md",
-    "_Sidebar.md"
+    "Anaconda-Navigator.md"
   ]
 }
