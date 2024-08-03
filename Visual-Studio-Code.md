@@ -15,6 +15,7 @@ Folge die Anweisungen für dein Betriebsystem (Windows, macOS, Linux), um [VS Co
 Man braucht nur ein Python Environment mit dem [Jupyter package](https://pypi.org/project/jupyter/) installiert.
 
 Man kann das Interpreter wählen. Siehe gelbes Teil unten.
+
 <div align="center">
 
 
