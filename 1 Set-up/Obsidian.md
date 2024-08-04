@@ -18,5 +18,5 @@ Hinweis:
 Neue Änderungen pullen
 
 ```PowerShell
-git pull <Wiki-URL>
+git pull <Wiki-URL> <local-branch>
 ```
