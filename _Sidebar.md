@@ -34,31 +34,31 @@
 
 ### 2.1 Rechner und Speicher
 
-#### 2.1.1 [Arithmetische Operatoren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Arithmetische-Operatoren)
+#### 2.1.1 [Arithmetische Operatoren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.1.1-Arithmetische-Operatoren)
 
-#### 2.1.2 [Datentypen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Datentypen)
+#### 2.1.2 [Datentypen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.1.2-Datentypen)
 
-#### 2.1.3 [Datenstrukturen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Datenstrukturen)
+#### 2.1.3 [Datenstrukturen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.1.3-Datenstrukturen)
 
 ### 2.2 Kontrollfluss
 
-#### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/if-Bedingung)
+#### 2.2.1 [if-Bedingung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.2.1-if-Bedingung)
 
-#### 2.2.2 [for-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/for-Schleife)
+#### 2.2.2 [for-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.2.2-for-Schleife)
 
-#### 2.2.3 [while-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/while-Schleife)
+#### 2.2.3 [while-Schleife](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.2.3-while-Schleife)
 
-#### 2.2.4 [match-Fallunterscheidung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/match-Fallunterscheidung)
+#### 2.2.4 [match-Fallunterscheidung](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.2.4-match-Fallunterscheidung)
 
 ### 2.3 Funktionen
 
-#### 2.3.1 [Built-in-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Built-in-Funktionen)
+#### 2.3.1 [Built-in-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.1-Built-in-Funktionen)
 
-#### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Benutzerdefinierte-Funktionen)
+#### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/2.3.2-HTW-Berlin-Pytorium/wiki/Benutzerdefinierte-Funktionen)
 
-#### 2.3.3 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Anonyme-Lambda-Funktionen)
+#### 2.3.3 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/2.3.3-HTW-Berlin-Pytorium/wiki/Anonyme-Lambda-Funktionen)
 
-#### 2.3.4 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Decorators)
+#### 2.3.4 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.4-Decorators)
 
 </details>
 
