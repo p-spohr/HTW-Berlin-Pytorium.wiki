@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md"
               }
             }
           }
@@ -146,23 +146,23 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c86dacd6cc7e7cf8",
+  "active": "2651ee37ecfe25be",
   "lastOpenFiles": [
-    "help(int).png",
-    "_Sidebar.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
+    "2 Grundlegend/2.1 Rechner und Speicher/_Rechner-und-Speicher.md",
+    "1 Set-up/Jupyter-Notebook.md",
     "1 Set-up/Home.md",
+    "1 Set-up/GitHub.md",
+    "1 Set-up/Git.md",
+    "1 Set-up/Anaconda-Navigator.md",
+    "_Sidebar.md",
+    "help(int).png",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
     "1 Set-up/Python-Installation.md",
     "1 Set-up/PowerShell.md",
-    "1 Set-up/Jupyter-Notebook.md",
-    "1 Set-up/Anaconda-Navigator.md",
-    "1 Set-up/Git.md",
     "2 Grundlegend/2.2 Kontrollfluss/_Kontrollfluss.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.2-for-Schleife.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
-    "1 Set-up/GitHub.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.1-if-Bedingung.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/_Rechner-und-Speicher.md",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.3-Datenstrukturen.md",
     "2 Grundlegend/2.3 Funktionen/2.3.1-Built-in-Funktionen.md",
     "2024-08-04.md",
