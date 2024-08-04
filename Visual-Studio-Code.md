@@ -44,3 +44,6 @@ VS Code kommt mit [VS Code CLI](https://code.visualstudio.com/docs/editor/comman
 
 
 ```
+
+
+[Jupyter Notebook](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Jupyter-Notebook) :right_arrow:

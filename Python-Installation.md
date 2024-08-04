@@ -26,4 +26,4 @@ PIP ist Pythons Package Manager und ist schon installiert. Tippe ***pip -h*** ei
 </div>
 
 
-:arrow_right: [Visual Studio Code](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Visual-Studio-Code)
+ [Visual Studio Code](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Visual-Studio-Code) :arrow_right:

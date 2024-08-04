@@ -21,10 +21,7 @@
 ### 1.5 Versionskontrolle
 #### 1.5.1 [Git](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Git)
 #### 1.5.2 [GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub)
-#### 1.5.3 [GitHub CLI](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub-CLI)
-#### 1.5.4 [Obsidian](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Obsidian)
-
-
+#### 1.5.3 [Obsidian](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Obsidian)
 
 
 </details>

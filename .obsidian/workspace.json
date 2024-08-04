@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git/GitHub.md",
+                "file": "GitHub.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,14 +25,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Obsidian.md",
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "888c412e5bae56b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -98,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Obsidian.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Obsidian.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Obsidian.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -159,35 +171,35 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "49c2667cc2e51149",
+  "active": "888c412e5bae56b6",
   "lastOpenFiles": [
-    "a test.md",
-    "Obsidian.md",
-    "().md",
+    "_Footer.md",
+    "GitHub.md",
+    "GitHub-CLI.md",
+    "Git.md",
+    "PowerShell.md",
+    "Python-venv.md",
+    "Anaconda-Navigator.md",
+    "Jupyter-Notebook.md",
+    "Visual-Studio-Code.md",
+    "Python-Installation.md",
+    "Rechner-und-Speicher.md",
+    "Arithmetische-Operatoren.md",
     "_Sidebar.md",
-    "Git/GitHub.md",
+    "Home.md",
+    "Obsidian.md",
+    "a test.md",
+    "().md",
     "Test 2.md",
-    "Git/Git.md",
-    "Git/GitHub-CLI.md",
     "Git",
     "for-Schleife.md",
     "Test/test1.md",
     "Test",
     "while-Schleife.md",
-    "Visual-Studio-Code.md",
-    "Python-venv.md",
-    "Python-Installation.md",
-    "PowerShell.md",
     "Objektorientiertes-Programmieren.md",
     "match‐Fallunterscheidung.md",
     "match-Fallunterscheidung.md",
     "Kommentare-und-Docstrings.md",
-    "Jupyter-Notebook.md",
-    "if-Bedingung.md",
-    "Home.md",
-    "Datentypen.md",
-    "Datenstrukturen.md",
-    "Built-in-Funktionen.md",
-    "Benutzerdefinierte-Funktionen.md"
+    "if-Bedingung.md"
   ]
 }

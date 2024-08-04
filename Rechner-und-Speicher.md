@@ -1,0 +1,6 @@
+
+[[Arithmetische-Operatoren]]
+
+[[Datentypen]]
+
+[[Datenstrukturen]]

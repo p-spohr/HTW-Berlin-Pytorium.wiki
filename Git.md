@@ -9,3 +9,7 @@
 [branch](https://git-scm.com/docs/git-branch)
 
 [clone](https://git-scm.com/docs/git-clone)
+
+
+
+[GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub) :right_arrow:
