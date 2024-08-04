@@ -8,4 +8,4 @@ https://cli.github.com/
 
 
 
-[Obsidian](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Obsidian) :right_arrow:
+[Obsidian](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Obsidian) :arrow_right:

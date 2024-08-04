@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "GitHub.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "GitHub.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "GitHub.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "GitHub.md"
               }
             }
           }
@@ -173,19 +173,19 @@
   },
   "active": "888c412e5bae56b6",
   "lastOpenFiles": [
-    "_Footer.md",
-    "GitHub.md",
     "GitHub-CLI.md",
+    "GitHub.md",
     "Git.md",
     "PowerShell.md",
     "Python-venv.md",
     "Anaconda-Navigator.md",
+    "Arithmetische-Operatoren.md",
     "Jupyter-Notebook.md",
     "Visual-Studio-Code.md",
     "Python-Installation.md",
-    "Rechner-und-Speicher.md",
-    "Arithmetische-Operatoren.md",
     "_Sidebar.md",
+    "_Footer.md",
+    "Rechner-und-Speicher.md",
     "Home.md",
     "Obsidian.md",
     "a test.md",

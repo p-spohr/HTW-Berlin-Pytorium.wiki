@@ -12,4 +12,4 @@
 
 
 
-[GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub) :right_arrow:
+[GitHub](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/GitHub) :arrow_right:
