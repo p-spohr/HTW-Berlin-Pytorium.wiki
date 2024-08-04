@@ -1,7 +1,7 @@
 # Set-Up
 
 Folge die [Python-Installation Anweisungen](https://www.python.org/downloads/) für dein Betriebssystem (Windows, macOS, Linux). 
-<br> <br>
+
 
 <div align="center">
 
@@ -9,11 +9,11 @@ Wenn alles erfolgreich ist, dann kann man ***py*** oder ***python*** in einem CL
 
 Tippe ***quit()*** ein, um das Interpreter zu schließen.
 
+
 <img width="675" alt="image" src="https://github.com/user-attachments/assets/bb617b96-2f5c-4bf6-9f4b-84ea92c151e6">
 
 </div>
 
-<br> <br>
 
 # Package Installation
 
