@@ -119,16 +119,20 @@
             "id": "760d675402965a35",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_Sidebar.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "graph",
+              "state": {}
+            }
+          },
+          {
+            "id": "2651ee37ecfe25be",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {}
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -194,7 +198,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +214,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -233,9 +235,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "_Sidebar.md"
-              }
+              "state": {}
             }
           }
         ]
@@ -255,19 +255,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "760d675402965a35",
+  "active": "2651ee37ecfe25be",
   "lastOpenFiles": [
+    "2 Grundlegend/_Grundlegend.md",
+    "2 Grundlegend/2.3 Funktionen/2.3.4-Decorators.md",
     "2 Grundlegend/2.3 Funktionen/_Funktionen.md",
+    "_Sidebar.md",
     "2 Grundlegend/2.2 Kontrollfluss/_Kontrollfluss.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.2-for-Schleife.md",
     "2 Grundlegend/2.1 Rechner und Speicher/_Rechner-und-Speicher.md",
     "2 Grundlegend/2.3 Funktionen/2.3.1-Built-in-Funktionen.md",
     "2 Grundlegend/2.3 Funktionen/2.3.2-Benutzerdefinierte-Funktionen.md",
     "2 Grundlegend/2.3 Funktionen/2.3.3-Anonyme-Lambda-Funktionen.md",
-    "_Sidebar.md",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
-    "2 Grundlegend/2.3 Funktionen/2.3.4-Decorators.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.4-match-Fallunterscheidung.md",
     "2 Grundlegend/match‐Fallunterscheidung.md",
     "2 Grundlegend/Kommentare-und-Docstrings.md",
@@ -290,7 +291,6 @@
     "1 Set-up/PowerShell.md",
     "1 Set-up/Python-venv.md",
     "1 Set-up/Jupyter-Notebook.md",
-    "1 Set-up/Visual-Studio-Code.md",
     "Git",
     "Test"
   ]
