@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 Set-up/Python-Installation.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1 Set-up/Python-Installation.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1 Set-up/Python-Installation.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 Set-up/Python-Installation.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -146,16 +146,17 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "2651ee37ecfe25be",
+  "active": "c86dacd6cc7e7cf8",
   "lastOpenFiles": [
+    "help(int).png",
+    "_Sidebar.md",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
+    "1 Set-up/Home.md",
+    "1 Set-up/Python-Installation.md",
     "1 Set-up/PowerShell.md",
     "1 Set-up/Jupyter-Notebook.md",
-    "1 Set-up/Home.md",
     "1 Set-up/Anaconda-Navigator.md",
     "1 Set-up/Git.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
-    "help(int).png",
-    "1 Set-up/Python-Installation.md",
     "2 Grundlegend/2.2 Kontrollfluss/_Kontrollfluss.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.2-for-Schleife.md",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
@@ -168,7 +169,6 @@
     "2 Grundlegend/_Grundlegend.md",
     "2 Grundlegend/2.3 Funktionen/2.3.4-Decorators.md",
     "2 Grundlegend/2.3 Funktionen/_Funktionen.md",
-    "_Sidebar.md",
     "2 Grundlegend/2.3 Funktionen/2.3.2-Benutzerdefinierte-Funktionen.md",
     "2 Grundlegend/2.3 Funktionen/2.3.3-Anonyme-Lambda-Funktionen.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.4-match-Fallunterscheidung.md",
@@ -177,9 +177,8 @@
     "2 Grundlegend/2.3 Funktionen",
     "2 Grundlegend/2.2 Kontrollfluss",
     "2 Grundlegend/2.1 Rechner und Speicher",
-    "2 Grundlegend/2.2 Kontrollfluss/2.2.3-while-Schleife.md",
     "5 Aufträge",
-    "4 Wichtige Libraries",
+    "4 Wichtige Bibliotheken",
     "3 Fortgeschritten",
     "2 Grundlegend",
     "1 Set-up",

@@ -81,7 +81,7 @@
 </details>
 
 
-## 4 Wichtige Libraries
+## 4 Wichtige Bibliotheken
 
 <details>
 <summary>Bibliothekskarte beantragen!</summary>

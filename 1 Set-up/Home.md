@@ -19,12 +19,15 @@
 
 # FAQ
 
-- Was ist Python? <br>
-- Warum sollte ich Python lernen? <br>
+- Was ist Python?
+	- Python ist eine vielseitige, interpretierte Programmiersprache, die für ihre einfache Syntax und Lesbarkeit bekannt ist. Sie wird häufig für Webentwicklung, Datenanalyse, künstliche Intelligenz und wissenschaftliches Rechnen verwendet. Dank einer großen Anzahl von Bibliotheken und Frameworks ist Python sowohl bei Anfängern als auch bei erfahrenen Entwicklern beliebt.
+- Warum sollte ich Python lernen?
+	- Python ist eine der am häufigsten verwendeten Programmiersprachen und wird in vielen Bereichen wie Webentwicklung, Datenanalyse und maschinellem Lernen eingesetzt. Die Syntax von Python ist unkompliziert, leicht zu erlernen und ist ideal für Leute mit keinem Informatikhintergrund.
 
 ---
 
 # Wissenswertes 
+
 <details>
 <summary> Wie alt ist Python? </summary>
 
