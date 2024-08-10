@@ -5,7 +5,7 @@
 <summary>Mach dich bereit!</summary>
 
 ### 1.1 Python Installation
-#### 1.1.1 [Direct Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.1-Python-Installation)
+#### 1.1.1 [Direkt Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.1-Python-Installation)
 #### 1.1.2 [Anaconda Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.2-Anaconda-Navigator)
 
 ### 1.2 Befehlszeilenschnittstelle

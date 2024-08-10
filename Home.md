@@ -9,11 +9,17 @@
 # Organisatorisches
 
 - Terminplan
-  - Einzelheiten werden noch bekannt gegeben
+	- Einzelheiten werden noch bekannt gegeben
 - Ziele
-  - Python Bausteine und die Standard Library
-  - Kommandozeilenschnittstelle und Automatisierung
-  - Data Science und Machine Learning
+	- Python Bausteine und die Standard Library
+	- Kommandozeilenschnittstelle und Automatisierung
+	- Data Science und Machine Learning
+- Set-Up
+	- Installiere Python direkt oder mit Anaconda
+		- [Direkt Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.1-Python-Installation)
+		- [Anaconda Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.2-Anaconda-Navigator) (Benutzeroberfläche)
+
+
 
 ---
 
@@ -32,6 +38,13 @@
 <summary> Wie alt ist Python? </summary>
 
 Python ist 33 Jahre alt!
-Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden. <br>
+Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht worden.
+
+</details>
+
+<details>
+<summary> Warum wurde es Python benannt? </summary>
+
+Es hat nichts mit der Schlange zu tun. Der Autor, Guido van Rossum, ist ein Fan von Monty Python - ein britische Komödietruppe.
 
 </details>
