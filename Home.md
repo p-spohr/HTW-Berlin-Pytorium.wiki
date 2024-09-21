@@ -45,6 +45,6 @@ Python war von Guido van Rossum erfunden und am 20. Februar 1991 veröffentlicht
 <details>
 <summary> Warum wurde es Python benannt? </summary>
 
-Es hat nichts mit der Schlange zu tun. Der Autor, Guido van Rossum, ist ein Fan von Monty Python - ein britische Komödietruppe.
+Es hat nichts mit der Schlange zu tun. Der Autor, Guido van Rossum, ist ein Fan von Monty Python - eine britische Komödietruppe.
 
 </details>
