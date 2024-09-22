@@ -30,6 +30,18 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "f6d4765a02a55604",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
         "currentTab": 1
@@ -161,9 +173,11 @@
   },
   "active": "9091a280d7469a5a",
   "lastOpenFiles": [
-    "1 Set-up/1.1 Python Installation/1.1.2-Anaconda-Navigator.md",
-    "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+    "radius.csv",
+    "radius.txt",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
+    "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+    "1 Set-up/1.1 Python Installation/1.1.2-Anaconda-Navigator.md",
     "1 Set-up/1.1 Python Installation/1.1.1-Python-Installation.md",
     "Home.md",
     "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
@@ -196,7 +210,6 @@
     "2 Grundlegend/2.2 Kontrollfluss",
     "2 Grundlegend/2.1 Rechner und Speicher",
     "5 Aufträge",
-    "4 Wichtige Bibliotheken",
-    "3 Fortgeschritten"
+    "4 Wichtige Bibliotheken"
   ]
 }
