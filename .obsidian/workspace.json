@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+                "file": "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+                "file": "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+                "file": "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md"
+                "file": "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md"
               }
             }
           }
@@ -173,22 +173,22 @@
   },
   "active": "9091a280d7469a5a",
   "lastOpenFiles": [
-    "radius.csv",
-    "radius.txt",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
-    "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
-    "1 Set-up/1.1 Python Installation/1.1.2-Anaconda-Navigator.md",
-    "1 Set-up/1.1 Python Installation/1.1.1-Python-Installation.md",
-    "Home.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
-    "2 Grundlegend/2.1 Rechner und Speicher/2.1.3-Datenstrukturen.md",
     "1 Set-up/1.4 Versionskontrolle/1.4.2-GitHub.md",
-    "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md",
     "1 Set-up/1.4 Versionskontrolle/1.4.1-Git.md",
     "1 Set-up/1.3 Code-Editor/1.3.2-Jupyter-Notebook.md",
     "1 Set-up/1.3 Code-Editor/1.3.1-Visual-Studio-Code.md",
     "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.3-Python-venv.md",
     "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.2-Python-pip.md",
+    "1 Set-up/1.2 Befehlszeilenschnittstelle/1.2.1-PowerShell.md",
+    "1 Set-up/1.1 Python Installation/1.1.2-Anaconda-Navigator.md",
+    "1 Set-up/1.1 Python Installation/1.1.1-Python-Installation.md",
+    "Home.md",
+    "1 Set-up/1.4 Versionskontrolle/1.4.3-Obsidian.md",
+    "radius.csv",
+    "radius.txt",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.1-Arithmetische-Operatoren.md",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.2-Datentypen.md",
+    "2 Grundlegend/2.1 Rechner und Speicher/2.1.3-Datenstrukturen.md",
     "Pasted image 20240810170935.png",
     "_Sidebar.md",
     "1 Set-up/1.4 Versionskontrolle",
@@ -209,7 +209,6 @@
     "2 Grundlegend/2.3 Funktionen",
     "2 Grundlegend/2.2 Kontrollfluss",
     "2 Grundlegend/2.1 Rechner und Speicher",
-    "5 Aufträge",
-    "4 Wichtige Bibliotheken"
+    "5 Aufträge"
   ]
 }

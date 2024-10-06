@@ -9,7 +9,9 @@
 # Organisatorisches
 
 - Terminplan
-	- Einzelheiten werden noch bekannt gegeben
+	- Anfangsdatum: 21.10.2024
+	- Dauer: 3 Stunden
+	- Rhythmus: jede 2. Woche
 - Ziele
 	- Python Bausteine und die Standard Library
 	- Kommandozeilenschnittstelle und Automatisierung
