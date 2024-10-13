@@ -10,7 +10,8 @@
 
 - Terminplan
 	- Anfangsdatum: 21.10.2024
-	- Dauer: 3 Stunden
+	- Raum: TGS Haus 1a/b 416
+	- Zeit: 16:00 - 19:00 Uhr montags
 	- Rhythmus: jede 2. Woche
 - Ziele
 	- Python Bausteine und die Standard Library
