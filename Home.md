@@ -15,6 +15,7 @@
 
 **Raum:** 
 TGS Haus 1a/b 416
+***Seminarraum, bitte bringen Sie einen Laptop mit.***
 
 **Zeit:** 
 16:00 - 19:00 Uhr montags
