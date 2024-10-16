@@ -8,19 +8,34 @@
 
 # Organisatorisches
 
-- Terminplan
-	- Anfangsdatum: 21.10.2024
-	- Raum: TGS Haus 1a/b 416
-	- Zeit: 16:00 - 19:00 Uhr montags
-	- Rhythmus: jede 2. Woche
-- Ziele
-	- Python Bausteine und die Standard Library
-	- Kommandozeilenschnittstelle und Automatisierung
-	- Data Science und Machine Learning
-- Set-Up
-	- Installiere Python direkt oder mit Anaconda
-		- [Direkt Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.1-Python-Installation)
-		- [Anaconda Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.2-Anaconda-Navigator) (Benutzeroberfläche)
+## Terminplan
+
+**Anfangsdatum:** 
+21.10.2024
+
+**Raum:** 
+TGS Haus 1a/b 416
+
+**Zeit:** 
+16:00 - 19:00 Uhr montags
+
+**Rhythmus:** 
+jede 2. Woche
+
+**Änderungen:**
+Keine
+
+## Ziele
+
+- Python Bausteine und die Standard Library
+- Kommandozeilenschnittstelle und Automatisierung
+- Data Science und Machine Learning
+
+## Set-Up
+
+- Installiere Python direkt oder mit Anaconda
+	- [Direkt Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.1-Python-Installation)
+	- [Anaconda Installation](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/1.1.2-Anaconda-Navigator) (Benutzeroberfläche)
 
 
 
