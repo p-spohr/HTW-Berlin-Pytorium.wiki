@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "5 Aufträge/Newbie/Kalender API.md",
+                "file": "5 Aufträge/Newbie/Kalender-Dictionary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kalender API"
+              "title": "Kalender-Dictionary"
             }
           },
           {
@@ -168,10 +168,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "5 Aufträge/Newbie/Kalender API.md"
+                "file": "5 Aufträge/Newbie/Kalender-Dictionary.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of Kalender API"
+              "title": "Outline of Kalender-Dictionary"
             }
           }
         ],
@@ -193,9 +193,11 @@
   },
   "active": "9091a280d7469a5a",
   "lastOpenFiles": [
+    "5 Aufträge/Newbie/Furry-Friends.md",
+    "_Sidebar.md",
+    "5 Aufträge/Newbie/Kalender-Dictionary.md",
     "5 Aufträge/Newbie",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.4-match-Fallunterscheidung.md",
-    "5 Aufträge/Newbie/Kalender API.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.3-while-Schleife.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.2-for-Schleife.md",
     "2 Grundlegend/2.2 Kontrollfluss/2.2.1-if-Bedingung.md",
@@ -223,7 +225,6 @@
     "python-folder-path.png",
     "py-list-paths.png",
     "python-website-download.png",
-    "Home.md",
     "radius.csv",
     "radius.txt",
     "Pasted image 20240810170935.png",
@@ -234,7 +235,6 @@
     "help(int).png",
     "2 Grundlegend/2.3 Funktionen",
     "2 Grundlegend/2.2 Kontrollfluss",
-    "2 Grundlegend/2.1 Rechner und Speicher",
-    "5 Aufträge"
+    "2 Grundlegend/2.1 Rechner und Speicher"
   ]
 }

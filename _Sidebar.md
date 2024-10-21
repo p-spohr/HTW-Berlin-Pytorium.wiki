@@ -93,27 +93,31 @@
 
 ### Newbie 💶
 
-#### Debug Hilfe für Python-Skript [Edmund - Frankfurt]
+#### [Kalender Dictionary](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Kalender-API)
 
-#### Funktionen Vereinfachen [Susi - Dortmund]
+#### [Furry Friends](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Furry-Friends)
+
+#### Debug Hilfe für Python-Skript [Edmund - Frankfurt] (noch nicht veröffentlicht)
+
+#### Funktionen Vereinfachen [Susi - Dortmund] (noch nicht veröffentlicht)
 
 ### Freelancer 💶 💶 
 
-#### Datenreinigung für Kuchenbasar (Excel) [Sportverein - Bremen]
+#### Datenreinigung für Kuchenbasar (Excel) [Sportverein - Bremen] (noch nicht veröffentlicht)
 
-#### Basketballmannschaft Datenanalyse [Coach Smith - Hamburg]
+#### Basketballmannschaft Datenanalyse [Coach Smith - Hamburg] (noch nicht veröffentlicht)
 
 ###  Junior 💶 💶 💶
 
-#### Python Environment Automatisierung [Tiller GmbH - Hannover]
+#### Python Environment Automatisierung [Tiller GmbH - Hannover] (noch nicht veröffentlicht)
 
-#### Local SQLite für Reisedaten [TAXInow GmbH - Hannover]
+#### Local SQLite für Reisedaten [TAXInow GmbH - Hannover] (noch nicht veröffentlicht)
 
 ###  Profi 💶 💶 💶 💶 
 
-#### Entschlüsselung von Dokumente [US Consulate - Berlin]
+#### Entschlüsselung von Dokumente [US Consulate - Berlin] (noch nicht veröffentlicht)
 
-#### Bilderkennung von Tieren [Avvenno AG - München]
+#### Bilderkennung von Tieren [Avvenno AG - München] (noch nicht veröffentlicht)
 
 </details>
 
