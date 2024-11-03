@@ -6,5 +6,7 @@ Er sagt, dass er eine Dictionary brauchen würde, wo er Aktivitäten in jeden Ka
 Fragen zu beachten:
 - Wie würde ein Jahr in ein Dictionary aussehen?
 - Wie sollten die Daten am Ende gespeichert werden?
+- Was ist der Unterschied zwischen 2025 und 2028?
 
-Sie müssen nur Python Standard Library benutzen.
+Bedingungen:
+- Sie müssen nur die Standardbibliothek benutzen.
