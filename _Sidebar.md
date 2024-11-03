@@ -45,8 +45,8 @@
 
 ### 2.3 Funktionen
 #### 2.3.1 [Built-in-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.1-Built-in-Funktionen)
-#### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/2.3.2-HTW-Berlin-Pytorium/wiki/2.3.2-Benutzerdefinierte-Funktionen)
-#### 2.3.3 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/2.3.3-HTW-Berlin-Pytorium/wiki/2.3.3-Anonyme-Lambda-Funktionen)
+#### 2.3.2 [Benutzerdefinierte-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.2-Benutzerdefinierte-Funktionen)
+#### 2.3.3 [Anonyme Lambda-Funktionen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.3-Anonyme-Lambda-Funktionen)
 #### 2.3.4 [Decorators](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/2.3.4-Decorators)
 
 </details>
