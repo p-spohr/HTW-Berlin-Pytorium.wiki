@@ -11,10 +11,13 @@
 ## Terminplan
 
 **Termine:** 
-- 21.10.2024 - Anfangsdatum
+- 21.10.2024 Anfangsdatum
 - 04.11.2024
+- 11.11.2024
 - 18.11.2024
+- 25.12.2024
 - 02.12.2024
+- 09.12.2024
 - 16.12.2024
 
 **Raum:** 
@@ -26,7 +29,7 @@ TGS Haus 1a/b 416
 16:00 - 19:00 Uhr
 
 **Änderungen:**
-Keine
+Findet jede Woche statt.
 
 ## Ziele
 
