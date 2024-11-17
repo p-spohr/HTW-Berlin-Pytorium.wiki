@@ -57,7 +57,7 @@
 <details>
 <summary>Wie ein Profi!</summary>
 
-### 3.1 [Objektorientiertes Programmieren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/Objektorientiertes-Programmieren)
+### 3.1 [Objektorientiertes Programmieren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/3.1-Objektorientiertes-Programmieren)
 
 ### 3.2 Reguläre Ausdrücke
 
