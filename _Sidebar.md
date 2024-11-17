@@ -75,9 +75,9 @@
 <details>
 <summary>Bibliothekskarte beantragen!</summary>
 
-### 4.1 [NumPy](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/NumPy)
+### 4.1 [NumPy](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/4.1-NumPy)
 
-### 4.2 [pandas](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/pandas)
+### 4.2 [pandas](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/4.2-pandas)
 
 ### 4.3 Matplotlib
 
