@@ -11,14 +11,15 @@
 ## Terminplan
 
 **Termine:** 
-- 21.10.2024 Anfangsdatum
-- 04.11.2024
-- 11.11.2024
-- 18.11.2024
-- 25.12.2024
-- 02.12.2024
-- 09.12.2024
-- 16.12.2024
+- [x] 21.10.2024 - Anfang, Set-Up, PowerShell
+- [x] 04.11.2024 - Set-Up, Rechner, Datatypen
+- [x] 11.11.2024 - Datastrukturen, Kontrollfluss
+- [ ] 18.11.2024 - Funktionen, Objektorientiertes Prog.
+- [ ] 25.12.2024 - NumPy, pandas, Matplotlib
+- [ ] 02.12.2024 - scikit-learn, TBA
+- [ ] 09.12.2024 - TBA
+- [ ] 16.12.2024 - TBA
+- [ ] 06.01.2025 - Präsentationen
 
 **Raum:** 
 TGS Haus 1a/b 416
