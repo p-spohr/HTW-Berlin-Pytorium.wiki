@@ -14,7 +14,7 @@
 - [x] 21.10.2024 - Anfang, Set-Up, PowerShell
 - [x] 04.11.2024 - Set-Up, Rechner, Datatypen
 - [x] 11.11.2024 - Datastrukturen, Kontrollfluss
-- [ ] 18.11.2024 - Funktionen, Objektorientiertes Prog.
+- [ ] 18.11.2024 - Funktionen, Objektorientiertes Prog. - ONLINE
 - [ ] 25.12.2024 - NumPy, pandas, Matplotlib
 - [ ] 02.12.2024 - scikit-learn, TBA
 - [ ] 09.12.2024 - TBA
@@ -29,8 +29,13 @@ TGS Haus 1a/b 416
 **Zeit:** 
 16:00 - 19:00 Uhr
 
+Online-Zimmer:
+
+https://join.rz.htw-berlin.de/bbb/pat-cut-zxs-uf5
+
 **Änderungen:**
-Findet jede Woche statt.
+- Findet jede Woche statt.
+- 18.11.2024 findet online statt.
 
 ## Ziele
 
