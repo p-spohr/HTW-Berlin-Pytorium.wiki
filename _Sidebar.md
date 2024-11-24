@@ -59,13 +59,7 @@
 
 ### 3.1 [Objektorientiertes Programmieren](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/3.1-Objektorientiertes-Programmieren)
 
-### 3.2 Reguläre Ausdrücke
-
-### 3.3 SQLite
-
-### 3.4 Argparser
-
-### 3.5 Tkinter
+### 3.2 [Module](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/3.2-Module)
 
 </details>
 
