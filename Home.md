@@ -16,7 +16,7 @@
 - [x] 11.11.2024 - Datastrukturen, Kontrollfluss
 - [x] 18.11.2024 - Built-in und benutzerdefinierte Funktionen - ONLINE
 - [ ] 25.12.2024 - OOP, NumPy, pandas
-- [ ] 02.12.2024 - Matplotlib, scikit-learn
+- [ ] 02.12.2024 - Matplotlib, Module
 - [ ] 09.12.2024 - scikit-learn, SciPy
 - [ ] 16.12.2024 - Präsentationsvorbereitung
 - [ ] 06.01.2025 - Präsentationen
