@@ -1,8 +1,8 @@
 # Welcome to the Python Tutorium Wiki!
 
-- [x] Alles auf ein Wiki!
-- [x] Einfach zu clonen order forken!
-- [x] Umfangreiche Beispiele!
+:white_check_mark: Alles auf ein Wiki!
+:white_check_mark: Einfach zu clonen order forken!
+:white_check_mark: Umfangreiche Beispiele!
 
 ---
 
