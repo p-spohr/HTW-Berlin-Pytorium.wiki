@@ -73,12 +73,13 @@
 
 ### 4.2 [pandas](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/4.2-pandas)
 
-### 4.3 Matplotlib
+### 4.3 [Matplotlib](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/4.3-Matplotlib)
 
-### 4.4 scikit-learn
+### 4.4 [scikit-learn](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/4.4-scikit-learn)
 
 </details>
 
+<!-- 
 
 ## 5 Aufträge
 
@@ -115,3 +116,4 @@
 
 </details>
 
+-->
