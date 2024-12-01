@@ -13,13 +13,13 @@
 ## Terminplan
 
 **Termine:** 
-- [x] 21.10.2024 - Anfang, Set-Up, PowerShell
+- [x] 21.10.2024 - Einleitung, Set-Up, PowerShell
 - [x] 04.11.2024 - Set-Up, Datatypen, Datastrukturen
 - [x] 11.11.2024 - Datastrukturen, Kontrollfluss
 - [x] 18.11.2024 - Built-in und benutzerdefinierte Funktionen - ONLINE
 - [x] 25.12.2024 - OOP, NumPy, pandas
-- [ ] 02.12.2024 - pandas, Matplotlib, Module
-- [ ] 09.12.2024 - scikit-learn
+- [ ] 02.12.2024 - pandas, Matplotlib, Module - ONLINE
+- [ ] 09.12.2024 - scikit-learn, Versionskontrolle
 - [ ] 16.12.2024 - Präsentationsvorbereitung
 - [ ] 06.01.2025 - Präsentationen
 
@@ -38,6 +38,7 @@ https://join.rz.htw-berlin.de/bbb/pat-cut-zxs-uf5
 **Änderungen:**
 - Findet jede Woche statt.
 - 18.11.2024 findet online statt.
+- 02.12.2024 findet online statt.
 
 ## Ziele
 
