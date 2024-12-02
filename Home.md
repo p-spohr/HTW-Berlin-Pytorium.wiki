@@ -38,7 +38,7 @@ https://join.rz.htw-berlin.de/bbb/pat-cut-zxs-uf5
 **Änderungen:**
 - Findet jede Woche statt.
 - 18.11.2024 findet online statt.
-- 02.12.2024 findet online statt.
+- 02.12.2024 findet um 14 Uhr online statt.
 
 ## Ziele
 
