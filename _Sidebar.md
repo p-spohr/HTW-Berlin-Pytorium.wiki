@@ -79,6 +79,17 @@
 
 </details>
 
+
+## 5 Präsentationen
+
+<details>
+<summary>Letzte Strecke!</summary>
+
+### 5.1 [Anweisungen](https://github.com/p-spohr/HTW-Berlin-Pytorium/wiki/5.1-Anweisungen)
+
+</details>
+
+
 <!-- 
 
 ## 5 Aufträge

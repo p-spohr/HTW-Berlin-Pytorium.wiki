@@ -19,8 +19,8 @@
 - [x] 18.11.2024 - Built-in und benutzerdefinierte Funktionen - ONLINE
 - [x] 25.12.2024 - OOP, NumPy, pandas
 - [x] 02.12.2024 - pandas, Matplotlib - ONLINE
-- [ ] 09.12.2024 - scikit-learn, Versionskontrolle, Module
-- [ ] 16.12.2024 - Präsentationsvorbereitung
+- [x] 09.12.2024 - scikit-learn, Versionskontrolle, Module
+- [x] 16.12.2024 - Präsentationsvorbereitung
 - [ ] 06.01.2025 - Präsentationen
 
 **Raum:** 
@@ -44,7 +44,7 @@ https://join.rz.htw-berlin.de/bbb/pat-cut-zxs-uf5
 
 - Python Bausteine und die Standard Library
 - Kommandozeilenschnittstelle und Automatisierung
-- Data Science und Machine Learning
+- Data Science und Analyse
 
 ## Set-Up
 
