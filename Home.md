@@ -21,7 +21,8 @@
 - [x] 02.12.2024 - pandas, Matplotlib - ONLINE
 - [x] 09.12.2024 - scikit-learn, Versionskontrolle, Module
 - [x] 16.12.2024 - Präsentationsvorbereitung
-- [ ] 06.01.2025 - Präsentationen
+- [x] 06.01.2025 - Probepräsentationen / Fragestunde
+- [ ] 13.01.2025 - Präsentationen / Abschluss
 
 **Raum:** 
 TGS Haus 1a/b 416
